@@ -1,5 +1,5 @@
 ## <img width="63" height="53" alt="axohello" src="https://github.com/user-attachments/assets/8fb65437-0cb9-4d18-af87-41decbde0c8a" /> HELLO I'm Anita !
-> ★ I'm Computer Science graduate and a massive hardware geek<br>
+> ★ I'm a Computer Science graduate and a massive hardware geek<br>
 ★ I've got a particular passion for operating systems, low-level programming and hardware experimentation<br>
 
 Currently studying computer systems with a focus on the intersection of computer hardware and software<br>
