@@ -18,10 +18,9 @@ Currently studying computer systems with a focus on the intersection of computer
 ### &nbsp;&nbsp;★ Tools
 &emsp;&emsp;&emsp; <img width="47" height="47" alt="nano" src="https://github.com/user-attachments/assets/ca0144e3-4b75-497e-aeb0-b8be55bf013d" />
 &nbsp; [![My Skills](https://skillicons.dev/icons?i=vscode&theme=light)](https://skillicons.dev)
-&nbsp; [![My Skills](https://skillicons.dev/icons?i=git,mysql,postgres&theme=light)](https://skillicons.dev)
+&nbsp; [![My Skills](https://skillicons.dev/icons?i=git,mysql&theme=light)](https://skillicons.dev)
 
-&emsp;&emsp;&emsp; [![My Skills](https://skillicons.dev/icons?i=docker&theme=light)](https://skillicons.dev)
-&nbsp; <img width="47" height="47" alt="qemu" src="https://github.com/user-attachments/assets/59d7abe9-0064-49ff-83b6-113176214533" />
+&emsp;&emsp;&emsp; <img width="47" height="47" alt="qemu" src="https://github.com/user-attachments/assets/59d7abe9-0064-49ff-83b6-113176214533" />
 &nbsp; <img width="47" height="47" alt="vmware" src="https://github.com/user-attachments/assets/5127a0ac-ba9b-401c-95ec-fe78c876ed49" />
 &nbsp; <img width="47" height="47" alt="trello" src="https://github.com/user-attachments/assets/4ad5c0ef-5652-4749-bb37-d3d17e79c5d2" />
 &nbsp; <img width="47" height="47" alt="drawio" src="https://github.com/user-attachments/assets/a7b3d6ee-6c07-4f2f-9e34-4c5deebe1673" />
