@@ -5,7 +5,7 @@
 Currently studying computer systems with a focus on the intersection of computer hardware and software<br>
 <sub>psst, hot take, nano best editor<sub>&nbsp; <img width="35" height="30" alt="axopopcorn" src="https://github.com/user-attachments/assets/b1035552-5242-4fcd-b131-c0bc2c7f5789" />(willing to die on that hill)
 
-## <img width="63" height="53" alt="axowork" src="https://github.com/user-attachments/assets/b8e2392f-9322-4829-a4c7-e7c74c90a4d6" /> Technologies & Tools
+## <img width="63" height="53" alt="axonerd" src="https://github.com/user-attachments/assets/c3d0752f-5f80-4887-ae08-7476360574c5" /> Technologies & Tools
 ### &nbsp;&nbsp;★ Operating Systems
 &emsp;&emsp;&emsp; [![My Skills](https://skillicons.dev/icons?i=linux,windows&theme=light)](https://skillicons.dev)
 
@@ -27,3 +27,4 @@ Currently studying computer systems with a focus on the intersection of computer
 
 ## <img width="63" height="53" alt="axolove" src="https://github.com/user-attachments/assets/619cba59-218f-42ee-996a-49d17d680928" /> Connect
 &emsp;&emsp;&emsp; [![My Skills](https://skillicons.dev/icons?i=gmail&theme=light)](mailto:issaannita@gmail.com)
+[<img width="70" height="50" alt="byani" src="https://github.com/user-attachments/assets/3c61c88d-f3dd-437f-b85e-632a60bf8f75" />](https://byani.pages.dev/)
