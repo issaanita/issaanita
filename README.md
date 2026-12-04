@@ -27,4 +27,4 @@ Currently studying computer systems with a focus on the intersection of computer
 
 ## <img width="63" height="53" alt="axolove" src="https://github.com/user-attachments/assets/619cba59-218f-42ee-996a-49d17d680928" /> Connect
 &emsp;&emsp;&emsp; [![My Skills](https://skillicons.dev/icons?i=gmail&theme=light)](mailto:issaannita@gmail.com)
-[<img width="70" height="50" alt="byani" src="https://github.com/user-attachments/assets/3c61c88d-f3dd-437f-b85e-632a60bf8f75" />](https://byani.pages.dev/)
+[<img width="70" height="50" alt="byani" src="https://github.com/user-attachments/assets/3c61c88d-f3dd-437f-b85e-632a60bf8f75" />](https://byannie.pages.dev/)
